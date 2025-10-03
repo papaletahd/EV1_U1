@@ -1,0 +1,32 @@
+/* Styles for Inicio component */
+.inicio-container {
+	text-align: center;
+	padding: 2rem;
+}
+
+.titulo {
+	color: #1e40af; /* azul */
+	font-size: 2rem;
+	margin-bottom: 1rem;
+}
+
+.botones {
+	margin-bottom: 1.5rem;
+}
+
+.btn {
+	background-color: #16a34a; /* verde */
+	color: white;
+	border: none;
+	padding: 0.6rem 1rem;
+	margin: 0 0.5rem;
+	border-radius: 6px;
+	cursor: pointer;
+}
+
+.imagen img {
+	max-width: 220px;
+	display: block;
+	margin: 0 auto;
+}
+
